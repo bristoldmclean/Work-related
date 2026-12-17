@@ -1,0 +1,799 @@
+<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
+Partial Class frmPricingSchedule
+    Inherits System.Windows.Forms.Form
+
+    'Form overrides dispose to clean up the component list.
+    <System.Diagnostics.DebuggerNonUserCode()>
+    Protected Overrides Sub Dispose(ByVal disposing As Boolean)
+        Try
+            If disposing AndAlso components IsNot Nothing Then
+                components.Dispose()
+            End If
+        Finally
+            MyBase.Dispose(disposing)
+        End Try
+    End Sub
+
+    'Required by the Windows Form Designer
+    Private components As System.ComponentModel.IContainer
+
+    'NOTE: The following procedure is required by the Windows Form Designer
+    'It can be modified using the Windows Form Designer.  
+    'Do not modify it using the code editor.
+    <System.Diagnostics.DebuggerStepThrough()>
+    Private Sub InitializeComponent()
+        Me.tlpMemberNames = New System.Windows.Forms.TableLayoutPanel()
+        Me.tlpMemberAccount = New System.Windows.Forms.TableLayoutPanel()
+        Me.tlpCityStateZip = New System.Windows.Forms.TableLayoutPanel()
+        Me.tlpMain = New System.Windows.Forms.TableLayoutPanel()
+        Me.lblHeader = New System.Windows.Forms.Label()
+        Me.lblInstructions = New System.Windows.Forms.Label()
+        Me.tlpBody = New System.Windows.Forms.TableLayoutPanel()
+        Me.ssStatusMessages = New System.Windows.Forms.StatusStrip()
+        Me.lblStatusMessage = New System.Windows.Forms.ToolStripStatusLabel()
+        Me.ToolStripProgressBar1 = New System.Windows.Forms.ToolStripProgressBar()
+        Me.lblConnection = New System.Windows.Forms.ToolStripStatusLabel()
+        Me.gbContactInformation = New System.Windows.Forms.GroupBox()
+        Me.tlpContactInformationFields = New System.Windows.Forms.TableLayoutPanel()
+        Me.lblContactMemberAccount = New System.Windows.Forms.Label()
+        Me.lblContactMemberFirstName = New System.Windows.Forms.Label()
+        Me.lblContactMemberAddress = New System.Windows.Forms.Label()
+        Me.lblContactMemberAddress2 = New System.Windows.Forms.Label()
+        Me.lblContactMemberCity = New System.Windows.Forms.Label()
+        Me.lblContactMemberState = New System.Windows.Forms.Label()
+        Me.lblContactMemberZip = New System.Windows.Forms.Label()
+        Me.txtContactMemberFirstName = New System.Windows.Forms.TextBox()
+        Me.txtContactMemberAddress = New System.Windows.Forms.TextBox()
+        Me.txtContactMemberAddress2 = New System.Windows.Forms.TextBox()
+        Me.txtContactMemberCity = New System.Windows.Forms.TextBox()
+        Me.txtContactMemberState = New System.Windows.Forms.TextBox()
+        Me.txtContactMemberZip = New System.Windows.Forms.TextBox()
+        Me.txtContactMemberAccount = New System.Windows.Forms.TextBox()
+        Me.gbPricingDetail = New System.Windows.Forms.GroupBox()
+        Me.tlpPricingDetails = New System.Windows.Forms.TableLayoutPanel()
+        Me.lblPricingScheduleStrategy = New System.Windows.Forms.Label()
+        Me.lstPricingScheduleStrategy = New System.Windows.Forms.ListBox()
+        Me.tlpinstitutionRow = New System.Windows.Forms.TableLayoutPanel()
+        Me.cboPricingScheduleInstitution = New System.Windows.Forms.ComboBox()
+        Me.txtPricingSchedulePreparedBy = New System.Windows.Forms.TextBox()
+        Me.txtPricingSchedulePreparedDate = New System.Windows.Forms.TextBox()
+        Me.tlpLabels = New System.Windows.Forms.TableLayoutPanel()
+        Me.lblPreparedBy = New System.Windows.Forms.Label()
+        Me.lblPricingSchedulePreparedDate = New System.Windows.Forms.Label()
+        Me.lblPricingScheduleInstitution = New System.Windows.Forms.Label()
+        Me.flpPricingScheduleButtonRow = New System.Windows.Forms.FlowLayoutPanel()
+        Me.btnPricingScheduleMainMenu = New System.Windows.Forms.Button()
+        Me.btnPricingScheduleCancel = New System.Windows.Forms.Button()
+        Me.btnPricingSchedulePopulateSchedule = New System.Windows.Forms.Button()
+        Me.txtContactMemberLastName = New System.Windows.Forms.TextBox()
+        Me.lblContactMemberLastName = New System.Windows.Forms.Label()
+        Me.tlpMemberNames.SuspendLayout()
+        Me.tlpMemberAccount.SuspendLayout()
+        Me.tlpCityStateZip.SuspendLayout()
+        Me.tlpMain.SuspendLayout()
+        Me.tlpBody.SuspendLayout()
+        Me.ssStatusMessages.SuspendLayout()
+        Me.gbContactInformation.SuspendLayout()
+        Me.tlpContactInformationFields.SuspendLayout()
+        Me.gbPricingDetail.SuspendLayout()
+        Me.tlpPricingDetails.SuspendLayout()
+        Me.tlpinstitutionRow.SuspendLayout()
+        Me.tlpLabels.SuspendLayout()
+        Me.flpPricingScheduleButtonRow.SuspendLayout()
+        Me.SuspendLayout()
+        '
+        'tlpMain
+        '
+        Me.tlpMain.ColumnCount = 1
+        Me.tlpMain.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.tlpMain.Controls.Add(Me.lblHeader, 0, 0)
+        Me.tlpMain.Controls.Add(Me.lblInstructions, 0, 1)
+        Me.tlpMain.Controls.Add(Me.tlpBody, 0, 2)
+        Me.tlpMain.Controls.Add(Me.ssStatusMessages, 0, 4)
+        Me.tlpMain.Controls.Add(Me.flpPricingScheduleButtonRow, 0, 3)
+        Me.tlpMain.AutoSize = False
+        Me.tlpMain.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowOnly
+        Me.tlpMain.MinimumSize = New System.Drawing.Size(0, 0)
+        Me.tlpMain.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpMain.Location = New System.Drawing.Point(0, 0)
+        Me.tlpMain.Margin = New System.Windows.Forms.Padding(0)
+        Me.tlpMain.Name = "tlpMain"
+        Me.tlpMain.Padding = New System.Windows.Forms.Padding(10)
+        Me.tlpMain.RowCount = 5
+        Me.tlpMain.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0.0!))
+        Me.tlpMain.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0.0!))
+        Me.tlpMain.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.tlpMain.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 40.0!))
+        Me.tlpMain.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 26.0!))
+        Me.tlpMain.Size = New System.Drawing.Size(500, 630)
+        Me.tlpMain.TabIndex = 0
+        '
+        'lblHeader
+        '
+        Me.lblHeader.Anchor = CType((System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Left), System.Windows.Forms.AnchorStyles)
+        Me.lblHeader.AutoSize = True
+        Me.lblHeader.Font = New System.Drawing.Font("Segoe UI", 14.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblHeader.Location = New System.Drawing.Point(12, 12)
+        Me.lblHeader.Margin = New System.Windows.Forms.Padding(0, 0, 0, 2)
+        Me.lblHeader.Name = "lblHeader"
+        Me.lblHeader.Size = New System.Drawing.Size(290, 32)
+        Me.lblHeader.TabIndex = 0
+        Me.lblHeader.Text = "Pricing Schedule Details"
+        '
+        'lblInstructions
+        '
+        Me.lblInstructions.AutoSize = True
+        Me.lblInstructions.Location = New System.Drawing.Point(12, 53)
+        Me.lblInstructions.Margin = New System.Windows.Forms.Padding(0, 0, 0, 6)
+        Me.lblInstructions.Name = "lblInstructions"
+        Me.lblInstructions.Size = New System.Drawing.Size(390, 20)
+        Me.lblInstructions.TabIndex = 1
+        Me.lblInstructions.Text = "Enter contact information and select the pricing details"
+        Me.lblInstructions.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        '
+        'tlpBody
+        '
+        Me.tlpBody.ColumnCount = 1
+        Me.tlpBody.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.tlpBody.Controls.Add(Me.gbContactInformation, 0, 0)
+        Me.tlpBody.Controls.Add(Me.gbPricingDetail, 0, 1)
+        Me.tlpBody.Location = New System.Drawing.Point(10, 70)
+        Me.tlpBody.Margin = New System.Windows.Forms.Padding(0)
+        Me.tlpBody.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpBody.AutoSize = False
+        Me.tlpBody.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowOnly
+        Me.tlpBody.AutoScroll = True
+        Me.tlpBody.AutoScrollMinSize = New System.Drawing.Size(0, 378)
+        Me.tlpBody.Name = "tlpBody"
+        Me.tlpBody.RowCount = 2
+        Me.tlpBody.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0.0!))
+        Me.tlpBody.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0.0!))
+        Me.tlpBody.Size = New System.Drawing.Size(480, 484)
+        Me.tlpBody.TabIndex = 2
+        '
+        'ssStatusMessages
+        '
+        Me.ssStatusMessages.AutoSize = False
+        Me.ssStatusMessages.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.ssStatusMessages.ImageScalingSize = New System.Drawing.Size(20, 20)
+        Me.ssStatusMessages.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.lblStatusMessage, Me.ToolStripProgressBar1, Me.lblConnection})
+        Me.ssStatusMessages.Location = New System.Drawing.Point(10, 594)
+        Me.ssStatusMessages.Margin = New System.Windows.Forms.Padding(0)
+        Me.ssStatusMessages.Name = "ssStatusMessages"
+        Me.ssStatusMessages.Size = New System.Drawing.Size(480, 26)
+        Me.ssStatusMessages.SizingGrip = False
+        Me.ssStatusMessages.TabIndex = 4
+        Me.ssStatusMessages.Text = "StatusStrip1"
+        '
+        'lblStatusMessage
+        '
+        Me.lblStatusMessage.Name = "lblStatusMessage"
+        Me.lblStatusMessage.Size = New System.Drawing.Size(493, 20)
+        Me.lblStatusMessage.Spring = True
+        Me.lblStatusMessage.Text = "Welcome, "
+        Me.lblStatusMessage.TextAlign = System.Drawing.ContentAlignment.TopLeft
+        '
+        'ToolStripProgressBar1
+        '
+        Me.ToolStripProgressBar1.Name = "ToolStripProgressBar1"
+        Me.ToolStripProgressBar1.Size = New System.Drawing.Size(100, 18)
+        '
+        'lblConnection
+        '
+        Me.lblConnection.ForeColor = System.Drawing.Color.White
+        Me.lblConnection.Name = "lblConnection"
+        Me.lblConnection.Overflow = System.Windows.Forms.ToolStripItemOverflow.Never
+        Me.lblConnection.Size = New System.Drawing.Size(39, 20)
+        Me.lblConnection.Text = "-----"
+        '
+        'gbContactInformation
+        '
+        Me.gbContactInformation.Controls.Add(Me.tlpContactInformationFields)
+        Me.gbContactInformation.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.gbContactInformation.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.gbContactInformation.Location = New System.Drawing.Point(0, 3)
+        Me.gbContactInformation.Margin = New System.Windows.Forms.Padding(0, 3, 0, 3)
+        Me.gbContactInformation.AutoSize = True
+        Me.gbContactInformation.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
+        Me.gbContactInformation.Name = "gbContactInformation"
+        Me.gbContactInformation.Padding = New System.Windows.Forms.Padding(6)
+        Me.gbContactInformation.Size = New System.Drawing.Size(480, 182)
+        Me.gbContactInformation.TabIndex = 0
+        Me.gbContactInformation.TabStop = False
+        Me.gbContactInformation.Text = "Contact Information"
+        '
+        'tlpContactInformationFields
+        '
+        Me.tlpContactInformationFields.ColumnCount = 3
+        Me.tlpContactInformationFields.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 30.0!))
+        Me.tlpContactInformationFields.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 35.0!))
+        Me.tlpContactInformationFields.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 35.0!))
+        Me.tlpContactInformationFields.Controls.Add(Me.tlpMemberAccount, 0, 0)
+        Me.tlpContactInformationFields.Controls.Add(Me.tlpMemberNames, 1, 0)
+        Me.tlpContactInformationFields.SetColumnSpan(Me.tlpMemberNames, 2)
+        Me.tlpContactInformationFields.Controls.Add(Me.lblContactMemberAddress, 0, 1)
+        Me.tlpContactInformationFields.SetColumnSpan(Me.lblContactMemberAddress, 2)
+        Me.tlpContactInformationFields.Controls.Add(Me.lblContactMemberAddress2, 2, 1)
+        Me.tlpContactInformationFields.Controls.Add(Me.txtContactMemberAddress, 0, 2)
+        Me.tlpContactInformationFields.SetColumnSpan(Me.txtContactMemberAddress, 2)
+        Me.tlpContactInformationFields.Controls.Add(Me.txtContactMemberAddress2, 2, 2)
+        Me.tlpContactInformationFields.Controls.Add(Me.tlpCityStateZip, 0, 3)
+        Me.tlpContactInformationFields.SetColumnSpan(Me.tlpCityStateZip, 3)
+        Me.tlpContactInformationFields.AutoSize = True
+        Me.tlpContactInformationFields.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
+        Me.tlpContactInformationFields.Dock = System.Windows.Forms.DockStyle.Top
+        Me.tlpContactInformationFields.Location = New System.Drawing.Point(6, 26)
+        Me.tlpContactInformationFields.Margin = New System.Windows.Forms.Padding(0)
+        Me.tlpContactInformationFields.Name = "tlpContactInformationFields"
+        Me.tlpContactInformationFields.RowCount = 4
+        Me.tlpContactInformationFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize))
+        Me.tlpContactInformationFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize))
+        Me.tlpContactInformationFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize))
+        Me.tlpContactInformationFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize))
+        Me.tlpContactInformationFields.Size = New System.Drawing.Size(468, 150)
+        Me.tlpContactInformationFields.TabIndex = 0
+        '
+        'tlpMemberNames
+        '
+        Me.tlpMemberNames.ColumnCount = 2
+        Me.tlpMemberNames.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50.0!))
+        Me.tlpMemberNames.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50.0!))
+        Me.tlpMemberNames.Controls.Add(Me.lblContactMemberFirstName, 0, 0)
+        Me.tlpMemberNames.Controls.Add(Me.txtContactMemberFirstName, 0, 1)
+        Me.tlpMemberNames.Controls.Add(Me.lblContactMemberLastName, 1, 0)
+        Me.tlpMemberNames.Controls.Add(Me.txtContactMemberLastName, 1, 1)
+        Me.tlpMemberNames.AutoSize = True
+        Me.tlpMemberNames.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
+        Me.tlpMemberNames.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpMemberNames.Margin = New System.Windows.Forms.Padding(0)
+        Me.tlpMemberNames.Name = "tlpMemberNames"
+        Me.tlpMemberNames.RowCount = 2
+        Me.tlpMemberNames.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize))
+        Me.tlpMemberNames.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize))
+        Me.tlpMemberNames.Size = New System.Drawing.Size(328, 50)
+        Me.tlpMemberNames.TabIndex = 1
+        '
+        'tlpMemberAccount
+        '
+        Me.tlpMemberAccount.ColumnCount = 1
+        Me.tlpMemberAccount.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.tlpMemberAccount.Controls.Add(Me.lblContactMemberAccount, 0, 0)
+        Me.tlpMemberAccount.Controls.Add(Me.txtContactMemberAccount, 0, 1)
+        Me.tlpMemberAccount.AutoSize = True
+        Me.tlpMemberAccount.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
+        Me.tlpMemberAccount.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpMemberAccount.Margin = New System.Windows.Forms.Padding(0)
+        Me.tlpMemberAccount.Name = "tlpMemberAccount"
+        Me.tlpMemberAccount.RowCount = 2
+        Me.tlpMemberAccount.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize))
+        Me.tlpMemberAccount.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize))
+        Me.tlpMemberAccount.Size = New System.Drawing.Size(140, 50)
+        Me.tlpMemberAccount.TabIndex = 0
+        '
+        'tlpCityStateZip
+        '
+        Me.tlpCityStateZip.ColumnCount = 3
+        Me.tlpCityStateZip.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.tlpCityStateZip.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 70.0!))
+        Me.tlpCityStateZip.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 110.0!))
+        Me.tlpCityStateZip.Controls.Add(Me.lblContactMemberCity, 0, 0)
+        Me.tlpCityStateZip.Controls.Add(Me.txtContactMemberCity, 0, 1)
+        Me.tlpCityStateZip.Controls.Add(Me.lblContactMemberState, 1, 0)
+        Me.tlpCityStateZip.Controls.Add(Me.txtContactMemberState, 1, 1)
+        Me.tlpCityStateZip.Controls.Add(Me.lblContactMemberZip, 2, 0)
+        Me.tlpCityStateZip.Controls.Add(Me.txtContactMemberZip, 2, 1)
+        Me.tlpCityStateZip.AutoSize = True
+        Me.tlpCityStateZip.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
+        Me.tlpCityStateZip.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpCityStateZip.Margin = New System.Windows.Forms.Padding(0)
+        Me.tlpCityStateZip.Name = "tlpCityStateZip"
+        Me.tlpCityStateZip.RowCount = 2
+        Me.tlpCityStateZip.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize))
+        Me.tlpCityStateZip.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize))
+        Me.tlpCityStateZip.Size = New System.Drawing.Size(468, 50)
+        Me.tlpCityStateZip.TabIndex = 6
+        '
+        'lblContactMemberAccount
+        '
+        Me.lblContactMemberAccount.AutoSize = True
+        Me.lblContactMemberAccount.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblContactMemberAccount.Location = New System.Drawing.Point(0, 254)
+        Me.lblContactMemberAccount.Margin = New System.Windows.Forms.Padding(2, 0, 4, 0)
+        Me.lblContactMemberAccount.Name = "lblContactMemberAccount"
+        Me.lblContactMemberAccount.Size = New System.Drawing.Size(142, 23)
+        Me.lblContactMemberAccount.TabIndex = 0
+        Me.lblContactMemberAccount.Text = "Member Account"
+        '
+        'lblContactMemberFirstName
+        '
+        Me.lblContactMemberFirstName.AutoSize = True
+        Me.lblContactMemberFirstName.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblContactMemberFirstName.Location = New System.Drawing.Point(0, 2)
+        Me.lblContactMemberFirstName.Margin = New System.Windows.Forms.Padding(2, 0, 4, 0)
+        Me.lblContactMemberFirstName.Name = "lblContactMemberFirstName"
+        Me.lblContactMemberFirstName.Size = New System.Drawing.Size(161, 23)
+        Me.lblContactMemberFirstName.TabIndex = 0
+        Me.lblContactMemberFirstName.Text = "Member First Name"
+        '
+        'lblContactMemberAddress
+        '
+        Me.lblContactMemberAddress.AutoSize = True
+        Me.lblContactMemberAddress.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblContactMemberAddress.Location = New System.Drawing.Point(0, 65)
+        Me.lblContactMemberAddress.Margin = New System.Windows.Forms.Padding(2, 0, 4, 0)
+        Me.lblContactMemberAddress.Name = "lblContactMemberAddress"
+        Me.lblContactMemberAddress.Size = New System.Drawing.Size(188, 23)
+        Me.lblContactMemberAddress.TabIndex = 2
+        Me.lblContactMemberAddress.Text = "Member Street Address"
+        '
+        'lblContactMemberAddress2
+        '
+        Me.lblContactMemberAddress2.AutoSize = True
+        Me.lblContactMemberAddress2.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblContactMemberAddress2.Location = New System.Drawing.Point(0, 128)
+        Me.lblContactMemberAddress2.Margin = New System.Windows.Forms.Padding(2, 0, 4, 0)
+        Me.lblContactMemberAddress2.Name = "lblContactMemberAddress2"
+        Me.lblContactMemberAddress2.Size = New System.Drawing.Size(207, 23)
+        Me.lblContactMemberAddress2.TabIndex = 4
+        Me.lblContactMemberAddress2.Text = "Address Line 2 (Apt/Suite)"
+        '
+        'lblContactMemberCity
+        '
+        Me.lblContactMemberCity.AutoSize = True
+        Me.lblContactMemberCity.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblContactMemberCity.Location = New System.Drawing.Point(0, 191)
+        Me.lblContactMemberCity.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
+        Me.lblContactMemberCity.Name = "lblContactMemberCity"
+        Me.lblContactMemberCity.Size = New System.Drawing.Size(108, 23)
+        Me.lblContactMemberCity.TabIndex = 3
+        Me.lblContactMemberCity.Text = "Member City"
+        '
+        'lblContactMemberState
+        '
+        Me.lblContactMemberState.AutoSize = True
+        Me.lblContactMemberState.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblContactMemberState.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblContactMemberState.Location = New System.Drawing.Point(300, 191)
+        Me.lblContactMemberState.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
+        Me.lblContactMemberState.Name = "lblContactMemberState"
+        Me.lblContactMemberState.Size = New System.Drawing.Size(200, 23)
+        Me.lblContactMemberState.TabIndex = 4
+        Me.lblContactMemberState.Text = "State"
+        '
+        'lblContactMemberZip
+        '
+        Me.lblContactMemberZip.AutoSize = True
+        Me.lblContactMemberZip.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblContactMemberZip.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblContactMemberZip.Location = New System.Drawing.Point(500, 191)
+        Me.lblContactMemberZip.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
+        Me.lblContactMemberZip.Name = "lblContactMemberZip"
+        Me.lblContactMemberZip.Size = New System.Drawing.Size(288, 23)
+        Me.lblContactMemberZip.TabIndex = 5
+        Me.lblContactMemberZip.Text = "ZIP Code"
+        '
+        'txtContactMemberFirstName
+        '
+        Me.txtContactMemberFirstName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtContactMemberFirstName.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtContactMemberFirstName.Location = New System.Drawing.Point(3, 30)
+        Me.txtContactMemberFirstName.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.txtContactMemberFirstName.Margin = New System.Windows.Forms.Padding(2, 1, 4, 3)
+        Me.txtContactMemberFirstName.Name = "txtContactMemberFirstName"
+        Me.txtContactMemberFirstName.Size = New System.Drawing.Size(158, 26)
+        Me.txtContactMemberFirstName.TabIndex = 1
+        Me.txtContactMemberFirstName.Tag = "Member First Name"
+        '
+        'txtContactMemberAddress
+        '
+        Me.txtContactMemberAddress.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtContactMemberAddress.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtContactMemberAddress.Location = New System.Drawing.Point(3, 93)
+        Me.txtContactMemberAddress.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.txtContactMemberAddress.Margin = New System.Windows.Forms.Padding(2, 1, 4, 3)
+        Me.txtContactMemberAddress.Name = "txtContactMemberAddress"
+        Me.txtContactMemberAddress.Size = New System.Drawing.Size(298, 26)
+        Me.txtContactMemberAddress.TabIndex = 3
+        Me.txtContactMemberAddress.Tag = "Member Street Address"
+        '
+        'txtContactMemberAddress2
+        '
+        Me.txtContactMemberAddress2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtContactMemberAddress2.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtContactMemberAddress2.Location = New System.Drawing.Point(3, 156)
+        Me.txtContactMemberAddress2.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.txtContactMemberAddress2.Margin = New System.Windows.Forms.Padding(2, 1, 4, 3)
+        Me.txtContactMemberAddress2.Name = "txtContactMemberAddress2"
+        Me.txtContactMemberAddress2.Size = New System.Drawing.Size(158, 26)
+        Me.txtContactMemberAddress2.TabIndex = 5
+        Me.txtContactMemberAddress2.Tag = ""
+        '
+        'txtContactMemberCity
+        '
+        Me.txtContactMemberCity.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtContactMemberCity.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtContactMemberCity.Location = New System.Drawing.Point(3, 219)
+        Me.txtContactMemberCity.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.txtContactMemberCity.Margin = New System.Windows.Forms.Padding(2, 1, 4, 3)
+        Me.txtContactMemberCity.Name = "txtContactMemberCity"
+        Me.txtContactMemberCity.Size = New System.Drawing.Size(282, 26)
+        Me.txtContactMemberCity.TabIndex = 0
+        Me.txtContactMemberCity.Tag = "Member City"
+        '
+        'txtContactMemberState
+        '
+        Me.txtContactMemberState.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtContactMemberState.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.txtContactMemberState.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtContactMemberState.Location = New System.Drawing.Point(303, 219)
+        Me.txtContactMemberState.Margin = New System.Windows.Forms.Padding(2, 1, 4, 3)
+        Me.txtContactMemberState.Name = "txtContactMemberState"
+        Me.txtContactMemberState.Size = New System.Drawing.Size(64, 26)
+        Me.txtContactMemberState.TabIndex = 1
+        Me.txtContactMemberState.Tag = "Member State"
+        '
+        'txtContactMemberZip
+        '
+        Me.txtContactMemberZip.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtContactMemberZip.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.txtContactMemberZip.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtContactMemberZip.Location = New System.Drawing.Point(503, 219)
+        Me.txtContactMemberZip.Margin = New System.Windows.Forms.Padding(2, 1, 4, 3)
+        Me.txtContactMemberZip.Name = "txtContactMemberZip"
+        Me.txtContactMemberZip.Size = New System.Drawing.Size(104, 26)
+        Me.txtContactMemberZip.TabIndex = 2
+        Me.txtContactMemberZip.Tag = "Member Zip"
+        '
+        'txtContactMemberAccount
+        '
+        Me.txtContactMemberAccount.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtContactMemberAccount.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtContactMemberAccount.Location = New System.Drawing.Point(3, 282)
+        Me.txtContactMemberAccount.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.txtContactMemberAccount.Margin = New System.Windows.Forms.Padding(2, 1, 4, 3)
+        Me.txtContactMemberAccount.Name = "txtContactMemberAccount"
+        Me.txtContactMemberAccount.Size = New System.Drawing.Size(134, 26)
+        Me.txtContactMemberAccount.TabIndex = 1
+        Me.txtContactMemberAccount.Tag = "Member Account"
+        '
+        'gbPricingDetail
+        '
+        Me.gbPricingDetail.Controls.Add(Me.tlpPricingDetails)
+        Me.gbPricingDetail.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.gbPricingDetail.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.gbPricingDetail.Location = New System.Drawing.Point(0, 291)
+        Me.gbPricingDetail.Margin = New System.Windows.Forms.Padding(0, 3, 0, 3)
+        Me.gbPricingDetail.AutoSize = True
+        Me.gbPricingDetail.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
+        Me.gbPricingDetail.Name = "gbPricingDetail"
+        Me.gbPricingDetail.Padding = New System.Windows.Forms.Padding(6)
+        Me.gbPricingDetail.Size = New System.Drawing.Size(480, 184)
+        Me.gbPricingDetail.TabIndex = 1
+        Me.gbPricingDetail.TabStop = False
+        Me.gbPricingDetail.Text = "Pricing Details"
+        '
+        'tlpPricingDetails
+        '
+        Me.tlpPricingDetails.ColumnCount = 1
+        Me.tlpPricingDetails.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.tlpPricingDetails.Controls.Add(Me.tlpLabels, 0, 0)
+        Me.tlpPricingDetails.Controls.Add(Me.tlpinstitutionRow, 0, 1)
+        Me.tlpPricingDetails.Controls.Add(Me.lblPricingScheduleStrategy, 0, 2)
+        Me.tlpPricingDetails.Controls.Add(Me.lstPricingScheduleStrategy, 0, 3)
+        Me.tlpPricingDetails.Location = New System.Drawing.Point(6, 26)
+        Me.tlpPricingDetails.Dock = System.Windows.Forms.DockStyle.Top
+        Me.tlpPricingDetails.Margin = New System.Windows.Forms.Padding(0)
+        Me.tlpPricingDetails.AutoSize = True
+        Me.tlpPricingDetails.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
+        Me.tlpPricingDetails.Name = "tlpPricingDetails"
+        Me.tlpPricingDetails.RowCount = 4
+        Me.tlpPricingDetails.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0.0!))
+        Me.tlpPricingDetails.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0.0!))
+        Me.tlpPricingDetails.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0.0!))
+        Me.tlpPricingDetails.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 80.0!))
+        Me.tlpPricingDetails.Size = New System.Drawing.Size(468, 152)
+        Me.tlpPricingDetails.TabIndex = 0
+        '
+        'lblPricingScheduleStrategy
+        '
+        Me.lblPricingScheduleStrategy.AutoSize = True
+        Me.lblPricingScheduleStrategy.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.lblPricingScheduleStrategy.Location = New System.Drawing.Point(3, 64)
+        Me.lblPricingScheduleStrategy.Margin = New System.Windows.Forms.Padding(2, 0, 2, 1)
+        Me.lblPricingScheduleStrategy.Name = "lblPricingScheduleStrategy"
+        Me.lblPricingScheduleStrategy.Size = New System.Drawing.Size(72, 20)
+        Me.lblPricingScheduleStrategy.TabIndex = 2
+        Me.lblPricingScheduleStrategy.Text = "Strategy"
+        '
+        'lstPricingScheduleStrategy
+        '
+        Me.lstPricingScheduleStrategy.Anchor = CType(((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
+            Or System.Windows.Forms.AnchorStyles.Left), System.Windows.Forms.AnchorStyles)
+        Me.lstPricingScheduleStrategy.ColumnWidth = 85
+        Me.lstPricingScheduleStrategy.Font = New System.Drawing.Font("Segoe UI", 8.0!)
+        Me.lstPricingScheduleStrategy.FormattingEnabled = True
+        Me.lstPricingScheduleStrategy.ItemHeight = 17
+        Me.lstPricingScheduleStrategy.Location = New System.Drawing.Point(3, 87)
+        Me.lstPricingScheduleStrategy.MultiColumn = True
+        Me.lstPricingScheduleStrategy.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lstPricingScheduleStrategy.IntegralHeight = False
+        Me.lstPricingScheduleStrategy.Margin = New System.Windows.Forms.Padding(2, 0, 4, 2)
+        Me.lstPricingScheduleStrategy.Name = "lstPricingScheduleStrategy"
+        Me.lstPricingScheduleStrategy.Size = New System.Drawing.Size(462, 78)
+        Me.lstPricingScheduleStrategy.TabIndex = 4
+        Me.lstPricingScheduleStrategy.Tag = "Strategy"
+        '
+        'tlpinstitutionRow
+        '
+        Me.tlpinstitutionRow.ColumnCount = 3
+        Me.tlpinstitutionRow.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 100.0!))
+        Me.tlpinstitutionRow.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.tlpinstitutionRow.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 120.0!))
+        Me.tlpinstitutionRow.Controls.Add(Me.cboPricingScheduleInstitution, 0, 0)
+        Me.tlpinstitutionRow.Controls.Add(Me.txtPricingSchedulePreparedBy, 1, 0)
+        Me.tlpinstitutionRow.Controls.Add(Me.txtPricingSchedulePreparedDate, 2, 0)
+        Me.tlpinstitutionRow.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpinstitutionRow.Location = New System.Drawing.Point(3, 32)
+        Me.tlpinstitutionRow.AutoSize = True
+        Me.tlpinstitutionRow.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
+        Me.tlpinstitutionRow.Margin = New System.Windows.Forms.Padding(0, 0, 0, 2)
+        Me.tlpinstitutionRow.Name = "tlpinstitutionRow"
+        Me.tlpinstitutionRow.RowCount = 1
+        Me.tlpinstitutionRow.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0.0!))
+        Me.tlpinstitutionRow.Size = New System.Drawing.Size(468, 32)
+        Me.tlpinstitutionRow.TabIndex = 3
+        '
+        'cboPricingScheduleInstitution
+        '
+        Me.cboPricingScheduleInstitution.Anchor = CType((System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.cboPricingScheduleInstitution.FormattingEnabled = True
+        Me.cboPricingScheduleInstitution.Items.AddRange(New Object() {"SECU", "NCPA", "GKCU"})
+        Me.cboPricingScheduleInstitution.Location = New System.Drawing.Point(2, 2)
+        Me.cboPricingScheduleInstitution.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.cboPricingScheduleInstitution.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.cboPricingScheduleInstitution.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.cboPricingScheduleInstitution.Name = "cboPricingScheduleInstitution"
+        Me.cboPricingScheduleInstitution.Size = New System.Drawing.Size(94, 26)
+        Me.cboPricingScheduleInstitution.TabIndex = 1
+        Me.cboPricingScheduleInstitution.Tag = "Institution"
+        '
+        'txtPricingSchedulePreparedBy
+        '
+        Me.txtPricingSchedulePreparedBy.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtPricingSchedulePreparedBy.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.txtPricingSchedulePreparedBy.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtPricingSchedulePreparedBy.Location = New System.Drawing.Point(208, 2)
+        Me.txtPricingSchedulePreparedBy.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtPricingSchedulePreparedBy.Name = "txtPricingSchedulePreparedBy"
+        Me.txtPricingSchedulePreparedBy.Size = New System.Drawing.Size(242, 26)
+        Me.txtPricingSchedulePreparedBy.TabIndex = 2
+        Me.txtPricingSchedulePreparedBy.Tag = "Prepared By"
+        '
+        'txtPricingSchedulePreparedDate
+        '
+        Me.txtPricingSchedulePreparedDate.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtPricingSchedulePreparedDate.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtPricingSchedulePreparedDate.Location = New System.Drawing.Point(414, 2)
+        Me.txtPricingSchedulePreparedDate.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtPricingSchedulePreparedDate.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.txtPricingSchedulePreparedDate.Name = "txtPricingSchedulePreparedDate"
+        Me.txtPricingSchedulePreparedDate.Size = New System.Drawing.Size(114, 26)
+        Me.txtPricingSchedulePreparedDate.TabIndex = 3
+        Me.txtPricingSchedulePreparedDate.Tag = "Prepared Date"
+        '
+        'tlpLabels
+        '
+        Me.tlpLabels.AutoSize = True
+        Me.tlpLabels.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
+        Me.tlpLabels.ColumnCount = 3
+        Me.tlpLabels.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 100.0!))
+        Me.tlpLabels.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.tlpLabels.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 120.0!))
+        Me.tlpLabels.Controls.Add(Me.lblPreparedBy, 1, 0)
+        Me.tlpLabels.Controls.Add(Me.lblPricingSchedulePreparedDate, 2, 0)
+        Me.tlpLabels.Controls.Add(Me.lblPricingScheduleInstitution, 0, 0)
+        Me.tlpLabels.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpLabels.Location = New System.Drawing.Point(3, 3)
+        Me.tlpLabels.Margin = New System.Windows.Forms.Padding(0)
+        Me.tlpLabels.Name = "tlpLabels"
+        Me.tlpLabels.RowCount = 1
+        Me.tlpLabels.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0.0!))
+        Me.tlpLabels.Size = New System.Drawing.Size(468, 20)
+        Me.tlpLabels.TabIndex = 5
+        '
+        'lblPreparedBy
+        '
+        Me.lblPreparedBy.AutoSize = True
+        Me.lblPreparedBy.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.lblPreparedBy.Location = New System.Drawing.Point(209, 0)
+        Me.lblPreparedBy.Margin = New System.Windows.Forms.Padding(2, 0, 4, 0)
+        Me.lblPreparedBy.Name = "lblPreparedBy"
+        Me.lblPreparedBy.Size = New System.Drawing.Size(102, 23)
+        Me.lblPreparedBy.TabIndex = 3
+        Me.lblPreparedBy.Text = "Prepared By"
+        '
+        'lblPricingSchedulePreparedDate
+        '
+        Me.lblPricingSchedulePreparedDate.AutoSize = True
+        Me.lblPricingSchedulePreparedDate.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.lblPricingSchedulePreparedDate.Location = New System.Drawing.Point(415, 0)
+        Me.lblPricingSchedulePreparedDate.Margin = New System.Windows.Forms.Padding(2, 0, 4, 0)
+        Me.lblPricingSchedulePreparedDate.Name = "lblPricingSchedulePreparedDate"
+        Me.lblPricingSchedulePreparedDate.Size = New System.Drawing.Size(120, 23)
+        Me.lblPricingSchedulePreparedDate.TabIndex = 4
+        Me.lblPricingSchedulePreparedDate.Text = "Prepared Date"
+        '
+        'lblPricingScheduleInstitution
+        '
+        Me.lblPricingScheduleInstitution.AutoSize = True
+        Me.lblPricingScheduleInstitution.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.lblPricingScheduleInstitution.Location = New System.Drawing.Point(3, 0)
+        Me.lblPricingScheduleInstitution.Margin = New System.Windows.Forms.Padding(2, 0, 4, 0)
+        Me.lblPricingScheduleInstitution.Name = "lblPricingScheduleInstitution"
+        Me.lblPricingScheduleInstitution.Size = New System.Drawing.Size(88, 23)
+        Me.lblPricingScheduleInstitution.TabIndex = 2
+        Me.lblPricingScheduleInstitution.Text = "Institution"
+        '
+        'flpPricingScheduleButtonRow
+        '
+        Me.flpPricingScheduleButtonRow.Controls.Add(Me.btnPricingScheduleMainMenu)
+        Me.flpPricingScheduleButtonRow.Controls.Add(Me.btnPricingScheduleCancel)
+        Me.flpPricingScheduleButtonRow.Controls.Add(Me.btnPricingSchedulePopulateSchedule)
+        Me.flpPricingScheduleButtonRow.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.flpPricingScheduleButtonRow.Location = New System.Drawing.Point(10, 554)
+        Me.flpPricingScheduleButtonRow.Margin = New System.Windows.Forms.Padding(0)
+        Me.flpPricingScheduleButtonRow.WrapContents = False
+        Me.flpPricingScheduleButtonRow.Padding = New System.Windows.Forms.Padding(0, 4, 0, 0)
+        Me.flpPricingScheduleButtonRow.Name = "flpPricingScheduleButtonRow"
+        Me.flpPricingScheduleButtonRow.Size = New System.Drawing.Size(480, 40)
+        Me.flpPricingScheduleButtonRow.TabIndex = 2
+        '
+        'btnPricingScheduleMainMenu
+        '
+        Me.btnPricingScheduleMainMenu.BackColor = System.Drawing.Color.SteelBlue
+        Me.btnPricingScheduleMainMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnPricingScheduleMainMenu.ForeColor = System.Drawing.Color.White
+        Me.btnPricingScheduleMainMenu.Location = New System.Drawing.Point(3, 0)
+        Me.btnPricingScheduleMainMenu.Margin = New System.Windows.Forms.Padding(3, 0, 3, 0)
+        Me.btnPricingScheduleMainMenu.Name = "btnPricingScheduleMainMenu"
+        Me.btnPricingScheduleMainMenu.Size = New System.Drawing.Size(154, 32)
+        Me.btnPricingScheduleMainMenu.TabIndex = 0
+        Me.btnPricingScheduleMainMenu.Text = "Main Menu"
+        Me.btnPricingScheduleMainMenu.UseVisualStyleBackColor = False
+        '
+        'btnPricingScheduleCancel
+        '
+        Me.btnPricingScheduleCancel.BackColor = System.Drawing.Color.SteelBlue
+        Me.btnPricingScheduleCancel.CausesValidation = False
+        Me.btnPricingScheduleCancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnPricingScheduleCancel.ForeColor = System.Drawing.Color.White
+        Me.btnPricingScheduleCancel.Location = New System.Drawing.Point(209, 0)
+        Me.btnPricingScheduleCancel.Margin = New System.Windows.Forms.Padding(3, 0, 3, 0)
+        Me.btnPricingScheduleCancel.Name = "btnPricingScheduleCancel"
+        Me.btnPricingScheduleCancel.Size = New System.Drawing.Size(154, 32)
+        Me.btnPricingScheduleCancel.TabIndex = 1
+        Me.btnPricingScheduleCancel.Text = "Clear"
+        Me.btnPricingScheduleCancel.UseVisualStyleBackColor = False
+        '
+        'btnPricingSchedulePopulateSchedule
+        '
+        Me.btnPricingSchedulePopulateSchedule.BackColor = System.Drawing.Color.SteelBlue
+        Me.btnPricingSchedulePopulateSchedule.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnPricingSchedulePopulateSchedule.ForeColor = System.Drawing.Color.White
+        Me.btnPricingSchedulePopulateSchedule.Location = New System.Drawing.Point(415, 0)
+        Me.btnPricingSchedulePopulateSchedule.Margin = New System.Windows.Forms.Padding(3, 0, 3, 0)
+        Me.btnPricingSchedulePopulateSchedule.Name = "btnPricingSchedulePopulateSchedule"
+        Me.btnPricingSchedulePopulateSchedule.Size = New System.Drawing.Size(154, 32)
+        Me.btnPricingSchedulePopulateSchedule.TabIndex = 2
+        Me.btnPricingSchedulePopulateSchedule.Text = "Populate Schedule"
+        Me.btnPricingSchedulePopulateSchedule.UseVisualStyleBackColor = False
+        '
+        'txtContactMemberLastName
+        '
+        Me.txtContactMemberLastName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtContactMemberLastName.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtContactMemberLastName.Location = New System.Drawing.Point(303, 30)
+        Me.txtContactMemberLastName.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.txtContactMemberLastName.Margin = New System.Windows.Forms.Padding(2, 1, 4, 3)
+        Me.txtContactMemberLastName.Name = "txtContactMemberLastName"
+        Me.txtContactMemberLastName.Size = New System.Drawing.Size(158, 26)
+        Me.txtContactMemberLastName.TabIndex = 3
+        Me.txtContactMemberLastName.Tag = "Member Last Name"
+        '
+        'lblContactMemberLastName
+        '
+        Me.lblContactMemberLastName.AutoSize = True
+        Me.lblContactMemberLastName.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblContactMemberLastName.Location = New System.Drawing.Point(300, 2)
+        Me.lblContactMemberLastName.Margin = New System.Windows.Forms.Padding(2, 0, 4, 0)
+        Me.lblContactMemberLastName.Name = "lblContactMemberLastName"
+        Me.lblContactMemberLastName.Size = New System.Drawing.Size(160, 23)
+        Me.lblContactMemberLastName.TabIndex = 2
+        Me.lblContactMemberLastName.Text = "Member Last Name"
+        '
+        'frmPricingSchedule
+        '
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 20.0!)
+        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+        Me.AutoSize = False
+        Me.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowOnly
+        Me.BackColor = System.Drawing.Color.WhiteSmoke
+        Me.ClientSize = New System.Drawing.Size(500, 630)
+        Me.Controls.Add(Me.tlpMain)
+        Me.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
+        Me.Name = "frmPricingSchedule"
+        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
+        Me.Text = "Populate Pricing Schedule"
+        Me.tlpMemberNames.ResumeLayout(False)
+        Me.tlpMemberNames.PerformLayout()
+        Me.tlpMemberAccount.ResumeLayout(False)
+        Me.tlpMemberAccount.PerformLayout()
+        Me.tlpCityStateZip.ResumeLayout(False)
+        Me.tlpCityStateZip.PerformLayout()
+        Me.tlpMain.ResumeLayout(False)
+        Me.tlpMain.PerformLayout()
+        Me.tlpBody.ResumeLayout(False)
+        Me.ssStatusMessages.ResumeLayout(False)
+        Me.ssStatusMessages.PerformLayout()
+        Me.gbContactInformation.ResumeLayout(False)
+        Me.tlpContactInformationFields.ResumeLayout(False)
+        Me.tlpContactInformationFields.PerformLayout()
+        Me.gbPricingDetail.ResumeLayout(False)
+        Me.tlpPricingDetails.ResumeLayout(False)
+        Me.tlpPricingDetails.PerformLayout()
+        Me.tlpinstitutionRow.ResumeLayout(False)
+        Me.tlpinstitutionRow.PerformLayout()
+        Me.tlpLabels.ResumeLayout(False)
+        Me.tlpLabels.PerformLayout()
+        Me.flpPricingScheduleButtonRow.ResumeLayout(False)
+        Me.ResumeLayout(False)
+
+    End Sub
+
+    Friend WithEvents tlpMemberNames As TableLayoutPanel
+    Friend WithEvents tlpMemberAccount As TableLayoutPanel
+    Friend WithEvents tlpCityStateZip As TableLayoutPanel
+    Friend WithEvents tlpMain As TableLayoutPanel
+    Friend WithEvents lblHeader As Label
+    Friend WithEvents lblInstructions As Label
+    Friend WithEvents tlpBody As TableLayoutPanel
+    Friend WithEvents gbContactInformation As GroupBox
+    Friend WithEvents tlpContactInformationFields As TableLayoutPanel
+    Friend WithEvents gbPricingDetail As GroupBox
+    Friend WithEvents flpPricingScheduleButtonRow As FlowLayoutPanel
+    Friend WithEvents lblContactMemberFirstName As Label
+    Friend WithEvents lblContactMemberAddress As Label
+    Friend WithEvents lblContactMemberAddress2 As Label
+    Friend WithEvents lblContactMemberCity As Label
+    Friend WithEvents lblContactMemberState As Label
+    Friend WithEvents lblContactMemberAccount As Label
+    Friend WithEvents lblContactMemberZip As Label
+    Friend WithEvents txtContactMemberFirstName As TextBox
+    Friend WithEvents txtContactMemberAddress As TextBox
+    Friend WithEvents txtContactMemberAddress2 As TextBox
+    Friend WithEvents txtContactMemberCity As TextBox
+    Friend WithEvents txtContactMemberState As TextBox
+    Friend WithEvents txtContactMemberZip As TextBox
+    Friend WithEvents txtContactMemberAccount As TextBox
+    Friend WithEvents btnPricingScheduleMainMenu As Button
+    Friend WithEvents btnPricingScheduleCancel As Button
+    Friend WithEvents btnPricingSchedulePopulateSchedule As Button
+    Friend WithEvents tlpPricingDetails As TableLayoutPanel
+    Friend WithEvents lblPricingScheduleStrategy As Label
+    Friend WithEvents lstPricingScheduleStrategy As ListBox
+    Friend WithEvents tlpinstitutionRow As TableLayoutPanel
+    Friend WithEvents cboPricingScheduleInstitution As ComboBox
+    Friend WithEvents txtPricingSchedulePreparedBy As TextBox
+    Friend WithEvents tlpLabels As TableLayoutPanel
+    Friend WithEvents lblPricingScheduleInstitution As Label
+    Friend WithEvents lblPreparedBy As Label
+    Friend WithEvents txtPricingSchedulePreparedDate As TextBox
+    Friend WithEvents lblPricingSchedulePreparedDate As Label
+    Friend WithEvents ssStatusMessages As StatusStrip
+    Friend WithEvents lblStatusMessage As ToolStripStatusLabel
+    Friend WithEvents ToolStripProgressBar1 As ToolStripProgressBar
+    Friend WithEvents lblConnection As ToolStripStatusLabel
+    Friend WithEvents lblContactMemberLastName As Label
+    Friend WithEvents txtContactMemberLastName As TextBox
+End Class
