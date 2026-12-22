@@ -1,0 +1,910 @@
+<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
+Partial Class frmMaintenance
+    Inherits System.Windows.Forms.Form
+
+    Private components As System.ComponentModel.IContainer
+
+    <System.Diagnostics.DebuggerNonUserCode()>
+    Protected Overrides Sub Dispose(disposing As Boolean)
+        Try
+            If disposing AndAlso components IsNot Nothing Then components.Dispose()
+        Finally
+            MyBase.Dispose(disposing)
+        End Try
+    End Sub
+
+    <System.Diagnostics.DebuggerStepThrough()>
+    Private Sub InitializeComponent()
+        Me.components = New System.ComponentModel.Container()
+        Me.tlpMain = New System.Windows.Forms.TableLayoutPanel()
+        Me.tlpMain.ColumnCount = 1
+        Me.tlpMain.RowCount = 2
+        Me.tlpMain.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpMain.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100!))
+        Me.tlpMain.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize))
+        Me.tlpMain.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100!))
+        Me.tlpMain.Padding = New System.Windows.Forms.Padding(10)
+        Me.lblTitle = New System.Windows.Forms.Label()
+        Me.lblTitle.Text = "Pricing Maintenance"
+        Me.lblTitle.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblTitle.Font = New System.Drawing.Font("Segoe UI", 14.0!, System.Drawing.FontStyle.Bold)
+        Me.lblTitle.ForeColor = System.Drawing.SystemColors.ControlText
+        Me.lblTitle.AutoSize = True
+        Me.lblTitle.Margin = New System.Windows.Forms.Padding(0, 0, 0, 6)
+        Me.tlpMain.Controls.Add(Me.lblTitle, 0, 0)
+        Me.tabMaintenance = New System.Windows.Forms.TabControl()
+        Me.tabMaintenance.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tabMaintenance.Margin = New System.Windows.Forms.Padding(0)
+        Me.tlpMain.Controls.Add(Me.tabMaintenance, 0, 1)
+        Me.tabStrategies = New System.Windows.Forms.TabPage()
+        Me.tabStrategies.Text = "Strategies"
+        Me.tabStrategies.Padding = New System.Windows.Forms.Padding(8)
+        Me.tabStrategies.UseVisualStyleBackColor = False
+        Me.tabStrategies.BackColor = System.Drawing.Color.WhiteSmoke
+        Me.tabMaintenance.Controls.Add(Me.tabStrategies)
+        Me.tlpStrategies = New System.Windows.Forms.TableLayoutPanel()
+        Me.tlpStrategies.ColumnCount = 1
+        Me.tlpStrategies.RowCount = 3
+        Me.tlpStrategies.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpStrategies.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100!))
+        Me.tlpStrategies.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100!))
+        Me.tlpStrategies.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 40.0!))
+        Me.tlpStrategies.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 26.0!))
+        Me.tabStrategies.Controls.Add(Me.tlpStrategies)
+        Me.tlpStrategyBody = New System.Windows.Forms.TableLayoutPanel()
+        Me.tlpStrategyBody.ColumnCount = 2
+        Me.tlpStrategyBody.RowCount = 1
+        Me.tlpStrategyBody.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpStrategyBody.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 31!))
+        Me.tlpStrategyBody.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 69!))
+        Me.tlpStrategyBody.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100!))
+        Me.tlpStrategies.Controls.Add(Me.tlpStrategyBody, 0, 0)
+        Me.tlpStrategyList = New System.Windows.Forms.TableLayoutPanel()
+        Me.tlpStrategyList.ColumnCount = 1
+        Me.tlpStrategyList.RowCount = 3
+        Me.tlpStrategyList.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpStrategyList.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100!))
+        Me.tlpStrategyList.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize))
+        Me.tlpStrategyList.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize))
+        Me.tlpStrategyList.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100!))
+        Me.gbStrategyRecords = New System.Windows.Forms.GroupBox()
+        Me.gbStrategyRecords.Controls.Add(Me.tlpStrategyList)
+        Me.gbStrategyRecords.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.gbStrategyRecords.Margin = New System.Windows.Forms.Padding(0, 0, 6, 0)
+        Me.gbStrategyRecords.Name = "gbStrategyRecords"
+        Me.gbStrategyRecords.Padding = New System.Windows.Forms.Padding(6)
+        Me.gbStrategyRecords.TabIndex = 0
+        Me.gbStrategyRecords.TabStop = False
+        Me.gbStrategyRecords.Text = "Strategies"
+        Me.tlpStrategyBody.Controls.Add(Me.gbStrategyRecords, 0, 0)
+        Me.tlpStrategyList.Padding = New System.Windows.Forms.Padding(0)
+        Me.lblStrategySearch = New System.Windows.Forms.Label()
+        Me.lblStrategySearch.AutoSize = True
+        Me.lblStrategySearch.Margin = New System.Windows.Forms.Padding(0, 0, 0, 2)
+        Me.lblStrategySearch.Text = "Search"
+        Me.tlpStrategyList.Controls.Add(Me.lblStrategySearch, 0, 0)
+        Me.txtStrategySearch = New System.Windows.Forms.TextBox()
+        Me.txtStrategySearch.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.txtStrategySearch.Margin = New System.Windows.Forms.Padding(0, 0, 0, 6)
+        Me.txtStrategySearch.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.tlpStrategyList.Controls.Add(Me.txtStrategySearch, 0, 1)
+        Me.lstStrategies = New System.Windows.Forms.ListBox()
+        Me.lstStrategies.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lstStrategies.Margin = New System.Windows.Forms.Padding(0)
+        Me.lstStrategies.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.lstStrategies.IntegralHeight = False
+        Me.lstStrategies.HorizontalScrollbar = True
+        Me.tlpStrategyList.Controls.Add(Me.lstStrategies, 0, 2)
+        Me.pnlStrategyEditor = New System.Windows.Forms.Panel()
+        Me.pnlStrategyEditor.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.pnlStrategyEditor.AutoScroll = True
+        Me.pnlStrategyEditor.BackColor = System.Drawing.Color.WhiteSmoke
+        Me.pnlStrategyEditor.Padding = New System.Windows.Forms.Padding(2)
+        Me.gbStrategyDetails = New System.Windows.Forms.GroupBox()
+        Me.gbStrategyDetails.Controls.Add(Me.pnlStrategyEditor)
+        Me.gbStrategyDetails.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.gbStrategyDetails.Margin = New System.Windows.Forms.Padding(0)
+        Me.gbStrategyDetails.Name = "gbStrategyDetails"
+        Me.gbStrategyDetails.Padding = New System.Windows.Forms.Padding(6)
+        Me.gbStrategyDetails.TabIndex = 1
+        Me.gbStrategyDetails.TabStop = False
+        Me.gbStrategyDetails.Text = "Strategy Details"
+        Me.tlpStrategyBody.Controls.Add(Me.gbStrategyDetails, 1, 0)
+        Me.tlpStrategyFields = New System.Windows.Forms.TableLayoutPanel()
+        Me.tlpStrategyFields.ColumnCount = 2
+        Me.tlpStrategyFields.RowCount = 19
+        Me.tlpStrategyFields.Dock = System.Windows.Forms.DockStyle.Top
+        Me.tlpStrategyFields.AutoSize = True
+        Me.tlpStrategyFields.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
+        Me.tlpStrategyFields.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 46!))
+        Me.tlpStrategyFields.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 54!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpStrategyFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.pnlStrategyEditor.Controls.Add(Me.tlpStrategyFields)
+        Me.lblStrategyInstitution = New System.Windows.Forms.Label()
+        Me.lblStrategyInstitution.Text = "Institution *"
+        Me.lblStrategyInstitution.AutoSize = True
+        Me.lblStrategyInstitution.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyInstitution.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyInstitution, 0, 0)
+        Me.txtStrategyInstitution = New System.Windows.Forms.TextBox()
+        Me.txtStrategyInstitution.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyInstitution.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyInstitution.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyInstitution.MaxLength = 100
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyInstitution, 1, 0)
+        Me.lblStrategyStrategyName = New System.Windows.Forms.Label()
+        Me.lblStrategyStrategyName.Text = "Strategy name *"
+        Me.lblStrategyStrategyName.AutoSize = True
+        Me.lblStrategyStrategyName.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyStrategyName.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyStrategyName, 0, 1)
+        Me.txtStrategyName = New System.Windows.Forms.TextBox()
+        Me.txtStrategyName.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyName.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyName.MaxLength = 50
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyName, 1, 1)
+        Me.lblStrategyAccountCount = New System.Windows.Forms.Label()
+        Me.lblStrategyAccountCount.Text = "Number of accounts"
+        Me.lblStrategyAccountCount.AutoSize = True
+        Me.lblStrategyAccountCount.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyAccountCount.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyAccountCount, 0, 2)
+        Me.txtStrategyAccountCount = New System.Windows.Forms.TextBox()
+        Me.txtStrategyAccountCount.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyAccountCount.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyAccountCount.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyAccountCount.MaxLength = 30
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyAccountCount, 1, 2)
+        Me.lblStrategyPricingSchedule = New System.Windows.Forms.Label()
+        Me.lblStrategyPricingSchedule.Text = "Pricing schedule"
+        Me.lblStrategyPricingSchedule.AutoSize = True
+        Me.lblStrategyPricingSchedule.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyPricingSchedule.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyPricingSchedule, 0, 3)
+        Me.txtStrategyPricingSchedule = New System.Windows.Forms.TextBox()
+        Me.txtStrategyPricingSchedule.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyPricingSchedule.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyPricingSchedule.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyPricingSchedule.MaxLength = 50
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyPricingSchedule, 1, 3)
+        Me.lblStrategyCardholderAgreement = New System.Windows.Forms.Label()
+        Me.lblStrategyCardholderAgreement.Text = "Cardholder agreement"
+        Me.lblStrategyCardholderAgreement.AutoSize = True
+        Me.lblStrategyCardholderAgreement.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyCardholderAgreement.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyCardholderAgreement, 0, 4)
+        Me.txtStrategyCardholderAgreement = New System.Windows.Forms.TextBox()
+        Me.txtStrategyCardholderAgreement.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyCardholderAgreement.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyCardholderAgreement.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyCardholderAgreement.MaxLength = 100
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyCardholderAgreement, 1, 4)
+        Me.lblStrategyStrategyDescription = New System.Windows.Forms.Label()
+        Me.lblStrategyStrategyDescription.Text = "Strategy description"
+        Me.lblStrategyStrategyDescription.AutoSize = True
+        Me.lblStrategyStrategyDescription.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyStrategyDescription.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyStrategyDescription, 0, 5)
+        Me.txtStrategyDescription = New System.Windows.Forms.TextBox()
+        Me.txtStrategyDescription.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyDescription.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyDescription.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyDescription.MaxLength = 500
+        Me.txtStrategyDescription.Multiline = True
+        Me.txtStrategyDescription.Size = New System.Drawing.Size(240, 56)
+        Me.txtStrategyDescription.ScrollBars = System.Windows.Forms.ScrollBars.Vertical
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyDescription, 1, 5)
+        Me.lblStrategyActualCashRate = New System.Windows.Forms.Label()
+        Me.lblStrategyActualCashRate.Text = "Actual cash rate (%)"
+        Me.lblStrategyActualCashRate.AutoSize = True
+        Me.lblStrategyActualCashRate.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyActualCashRate.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyActualCashRate, 0, 6)
+        Me.txtStrategyActualCashRate = New System.Windows.Forms.TextBox()
+        Me.txtStrategyActualCashRate.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyActualCashRate.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyActualCashRate.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyActualCashRate.MaxLength = 30
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyActualCashRate, 1, 6)
+        Me.lblStrategyActualPurchaseAPR = New System.Windows.Forms.Label()
+        Me.lblStrategyActualPurchaseAPR.Text = "Actual purchase APR (%)"
+        Me.lblStrategyActualPurchaseAPR.AutoSize = True
+        Me.lblStrategyActualPurchaseAPR.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyActualPurchaseAPR.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyActualPurchaseAPR, 0, 7)
+        Me.txtStrategyActualPurchaseAPR = New System.Windows.Forms.TextBox()
+        Me.txtStrategyActualPurchaseAPR.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyActualPurchaseAPR.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyActualPurchaseAPR.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyActualPurchaseAPR.MaxLength = 30
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyActualPurchaseAPR, 1, 7)
+        Me.lblStrategyMonthlyPeriodicRate = New System.Windows.Forms.Label()
+        Me.lblStrategyMonthlyPeriodicRate.Text = "Monthly periodic rate (%)"
+        Me.lblStrategyMonthlyPeriodicRate.AutoSize = True
+        Me.lblStrategyMonthlyPeriodicRate.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyMonthlyPeriodicRate.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyMonthlyPeriodicRate, 0, 8)
+        Me.txtStrategyMonthlyPeriodicRate = New System.Windows.Forms.TextBox()
+        Me.txtStrategyMonthlyPeriodicRate.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyMonthlyPeriodicRate.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyMonthlyPeriodicRate.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyMonthlyPeriodicRate.MaxLength = 30
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyMonthlyPeriodicRate, 1, 8)
+        Me.lblStrategyCashBaseRate = New System.Windows.Forms.Label()
+        Me.lblStrategyCashBaseRate.Text = "Cash base rate (points)"
+        Me.lblStrategyCashBaseRate.AutoSize = True
+        Me.lblStrategyCashBaseRate.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyCashBaseRate.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyCashBaseRate, 0, 9)
+        Me.txtStrategyCashBaseRate = New System.Windows.Forms.TextBox()
+        Me.txtStrategyCashBaseRate.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyCashBaseRate.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyCashBaseRate.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyCashBaseRate.MaxLength = 30
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyCashBaseRate, 1, 9)
+        Me.lblStrategyMerchandiseBaseRate = New System.Windows.Forms.Label()
+        Me.lblStrategyMerchandiseBaseRate.Text = "Merchandise base rate (points)"
+        Me.lblStrategyMerchandiseBaseRate.AutoSize = True
+        Me.lblStrategyMerchandiseBaseRate.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyMerchandiseBaseRate.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyMerchandiseBaseRate, 0, 10)
+        Me.txtStrategyMerchandiseBaseRate = New System.Windows.Forms.TextBox()
+        Me.txtStrategyMerchandiseBaseRate.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyMerchandiseBaseRate.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyMerchandiseBaseRate.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyMerchandiseBaseRate.MaxLength = 30
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyMerchandiseBaseRate, 1, 10)
+        Me.lblStrategyLateChargeMaximum = New System.Windows.Forms.Label()
+        Me.lblStrategyLateChargeMaximum.Text = "Late charge maximum"
+        Me.lblStrategyLateChargeMaximum.AutoSize = True
+        Me.lblStrategyLateChargeMaximum.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyLateChargeMaximum.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyLateChargeMaximum, 0, 11)
+        Me.txtStrategyLateChargeMaximum = New System.Windows.Forms.TextBox()
+        Me.txtStrategyLateChargeMaximum.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyLateChargeMaximum.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyLateChargeMaximum.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyLateChargeMaximum.MaxLength = 100
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyLateChargeMaximum, 1, 11)
+        Me.lblStrategyCheckChargeMinimumOrFixed = New System.Windows.Forms.Label()
+        Me.lblStrategyCheckChargeMinimumOrFixed.Text = "Check charge minimum / fixed"
+        Me.lblStrategyCheckChargeMinimumOrFixed.AutoSize = True
+        Me.lblStrategyCheckChargeMinimumOrFixed.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyCheckChargeMinimumOrFixed.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyCheckChargeMinimumOrFixed, 0, 12)
+        Me.txtStrategyCheckChargeMinimumOrFixed = New System.Windows.Forms.TextBox()
+        Me.txtStrategyCheckChargeMinimumOrFixed.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyCheckChargeMinimumOrFixed.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyCheckChargeMinimumOrFixed.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyCheckChargeMinimumOrFixed.MaxLength = 100
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyCheckChargeMinimumOrFixed, 1, 12)
+        Me.lblStrategyItemChargeAmount = New System.Windows.Forms.Label()
+        Me.lblStrategyItemChargeAmount.Text = "Item charge / ATM charge"
+        Me.lblStrategyItemChargeAmount.AutoSize = True
+        Me.lblStrategyItemChargeAmount.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyItemChargeAmount.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyItemChargeAmount, 0, 13)
+        Me.txtStrategyItemChargeAmount = New System.Windows.Forms.TextBox()
+        Me.txtStrategyItemChargeAmount.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyItemChargeAmount.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyItemChargeAmount.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyItemChargeAmount.MaxLength = 100
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyItemChargeAmount, 1, 13)
+        Me.lblStrategyBalanceTransferFee = New System.Windows.Forms.Label()
+        Me.lblStrategyBalanceTransferFee.Text = "Balance transfer fee"
+        Me.lblStrategyBalanceTransferFee.AutoSize = True
+        Me.lblStrategyBalanceTransferFee.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyBalanceTransferFee.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyBalanceTransferFee, 0, 14)
+        Me.txtStrategyBalanceTransferFee = New System.Windows.Forms.TextBox()
+        Me.txtStrategyBalanceTransferFee.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyBalanceTransferFee.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyBalanceTransferFee.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyBalanceTransferFee.MaxLength = 100
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyBalanceTransferFee, 1, 14)
+        Me.lblStrategyMinimumPaymentAmount = New System.Windows.Forms.Label()
+        Me.lblStrategyMinimumPaymentAmount.Text = "Minimum payment amount"
+        Me.lblStrategyMinimumPaymentAmount.AutoSize = True
+        Me.lblStrategyMinimumPaymentAmount.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyMinimumPaymentAmount.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyMinimumPaymentAmount, 0, 15)
+        Me.txtStrategyMinimumPaymentAmount = New System.Windows.Forms.TextBox()
+        Me.txtStrategyMinimumPaymentAmount.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyMinimumPaymentAmount.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyMinimumPaymentAmount.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyMinimumPaymentAmount.MaxLength = 100
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyMinimumPaymentAmount, 1, 15)
+        Me.lblStrategyMinimumPaymentPercent = New System.Windows.Forms.Label()
+        Me.lblStrategyMinimumPaymentPercent.Text = "Minimum payment rate (%)"
+        Me.lblStrategyMinimumPaymentPercent.AutoSize = True
+        Me.lblStrategyMinimumPaymentPercent.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyMinimumPaymentPercent.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyMinimumPaymentPercent, 0, 16)
+        Me.txtStrategyMinimumPaymentPercent = New System.Windows.Forms.TextBox()
+        Me.txtStrategyMinimumPaymentPercent.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtStrategyMinimumPaymentPercent.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtStrategyMinimumPaymentPercent.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtStrategyMinimumPaymentPercent.MaxLength = 30
+        Me.tlpStrategyFields.Controls.Add(Me.txtStrategyMinimumPaymentPercent, 1, 16)
+        Me.lblStrategyAsOfDate = New System.Windows.Forms.Label()
+        Me.lblStrategyAsOfDate.Text = "As of date"
+        Me.lblStrategyAsOfDate.AutoSize = True
+        Me.lblStrategyAsOfDate.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyAsOfDate.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyAsOfDate, 0, 17)
+        Me.dtpStrategyAsOfDate = New System.Windows.Forms.DateTimePicker()
+        Me.dtpStrategyAsOfDate.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.dtpStrategyAsOfDate.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.dtpStrategyAsOfDate.Format = System.Windows.Forms.DateTimePickerFormat.Short
+        Me.dtpStrategyAsOfDate.ShowCheckBox = True
+        Me.dtpStrategyAsOfDate.Checked = False
+        Me.tlpStrategyFields.Controls.Add(Me.dtpStrategyAsOfDate, 1, 17)
+        Me.lblStrategyIsActive = New System.Windows.Forms.Label()
+        Me.lblStrategyIsActive.Text = "Active"
+        Me.lblStrategyIsActive.AutoSize = True
+        Me.lblStrategyIsActive.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblStrategyIsActive.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpStrategyFields.Controls.Add(Me.lblStrategyIsActive, 0, 18)
+        Me.chkStrategyIsActive = New System.Windows.Forms.CheckBox()
+        Me.chkStrategyIsActive.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.chkStrategyIsActive.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.chkStrategyIsActive.AutoSize = True
+        Me.chkStrategyIsActive.Checked = True
+        Me.tlpStrategyFields.Controls.Add(Me.chkStrategyIsActive, 1, 18)
+        Me.lblStrategyStatus = New System.Windows.Forms.Label()
+        Me.lblStrategyStatus.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblStrategyStatus.Text = "Select a record to edit."
+        Me.lblStrategyStatus.ForeColor = System.Drawing.Color.DimGray
+        Me.lblStrategyStatus.AutoEllipsis = True
+        Me.lblStrategyStatus.Margin = New System.Windows.Forms.Padding(0)
+        Me.lblStrategyStatus.Padding = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.lblStrategyStatus.BackColor = System.Drawing.SystemColors.Control
+        Me.lblStrategyStatus.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.tlpStrategies.Controls.Add(Me.lblStrategyStatus, 0, 2)
+        Me.flpStrategyButtons = New System.Windows.Forms.FlowLayoutPanel()
+        Me.flpStrategyButtons.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.flpStrategyButtons.FlowDirection = System.Windows.Forms.FlowDirection.RightToLeft
+        Me.flpStrategyButtons.WrapContents = False
+        Me.flpStrategyButtons.Margin = New System.Windows.Forms.Padding(0)
+        Me.tlpStrategies.Controls.Add(Me.flpStrategyButtons, 0, 1)
+        Me.btnStrategyClose = New System.Windows.Forms.Button()
+        Me.btnStrategyClose.Text = "Close"
+        Me.btnStrategyClose.Size = New System.Drawing.Size(96, 32)
+        Me.btnStrategyClose.Margin = New System.Windows.Forms.Padding(6, 4, 0, 0)
+        Me.btnStrategyClose.BackColor = System.Drawing.Color.SteelBlue
+        Me.btnStrategyClose.ForeColor = System.Drawing.Color.White
+        Me.btnStrategyClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnStrategyClose.UseVisualStyleBackColor = False
+        Me.flpStrategyButtons.Controls.Add(Me.btnStrategyClose)
+        Me.btnStrategySave = New System.Windows.Forms.Button()
+        Me.btnStrategySave.Text = "Save"
+        Me.btnStrategySave.Size = New System.Drawing.Size(96, 32)
+        Me.btnStrategySave.Margin = New System.Windows.Forms.Padding(6, 4, 0, 0)
+        Me.btnStrategySave.BackColor = System.Drawing.Color.SteelBlue
+        Me.btnStrategySave.ForeColor = System.Drawing.Color.White
+        Me.btnStrategySave.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnStrategySave.UseVisualStyleBackColor = False
+        Me.flpStrategyButtons.Controls.Add(Me.btnStrategySave)
+        Me.btnStrategyCancel = New System.Windows.Forms.Button()
+        Me.btnStrategyCancel.Text = "Cancel"
+        Me.btnStrategyCancel.Size = New System.Drawing.Size(96, 32)
+        Me.btnStrategyCancel.Margin = New System.Windows.Forms.Padding(6, 4, 0, 0)
+        Me.btnStrategyCancel.BackColor = System.Drawing.Color.SteelBlue
+        Me.btnStrategyCancel.ForeColor = System.Drawing.Color.White
+        Me.btnStrategyCancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnStrategyCancel.UseVisualStyleBackColor = False
+        Me.flpStrategyButtons.Controls.Add(Me.btnStrategyCancel)
+        Me.btnStrategyNew = New System.Windows.Forms.Button()
+        Me.btnStrategyNew.Text = "New"
+        Me.btnStrategyNew.Size = New System.Drawing.Size(96, 32)
+        Me.btnStrategyNew.Margin = New System.Windows.Forms.Padding(6, 4, 0, 0)
+        Me.btnStrategyNew.BackColor = System.Drawing.Color.SteelBlue
+        Me.btnStrategyNew.ForeColor = System.Drawing.Color.White
+        Me.btnStrategyNew.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnStrategyNew.UseVisualStyleBackColor = False
+        Me.flpStrategyButtons.Controls.Add(Me.btnStrategyNew)
+        Me.btnStrategyReload = New System.Windows.Forms.Button()
+        Me.btnStrategyReload.Text = "Reload"
+        Me.btnStrategyReload.Size = New System.Drawing.Size(96, 32)
+        Me.btnStrategyReload.Margin = New System.Windows.Forms.Padding(6, 4, 0, 0)
+        Me.btnStrategyReload.BackColor = System.Drawing.Color.SteelBlue
+        Me.btnStrategyReload.ForeColor = System.Drawing.Color.White
+        Me.btnStrategyReload.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnStrategyReload.UseVisualStyleBackColor = False
+        Me.flpStrategyButtons.Controls.Add(Me.btnStrategyReload)
+        Me.tabUsers = New System.Windows.Forms.TabPage()
+        Me.tabUsers.Text = "Users"
+        Me.tabUsers.Padding = New System.Windows.Forms.Padding(8)
+        Me.tabUsers.UseVisualStyleBackColor = False
+        Me.tabUsers.BackColor = System.Drawing.Color.WhiteSmoke
+        Me.tabMaintenance.Controls.Add(Me.tabUsers)
+        Me.tlpUsers = New System.Windows.Forms.TableLayoutPanel()
+        Me.tlpUsers.ColumnCount = 1
+        Me.tlpUsers.RowCount = 3
+        Me.tlpUsers.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpUsers.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100!))
+        Me.tlpUsers.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100!))
+        Me.tlpUsers.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 40.0!))
+        Me.tlpUsers.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 26.0!))
+        Me.tabUsers.Controls.Add(Me.tlpUsers)
+        Me.tlpUserBody = New System.Windows.Forms.TableLayoutPanel()
+        Me.tlpUserBody.ColumnCount = 2
+        Me.tlpUserBody.RowCount = 1
+        Me.tlpUserBody.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpUserBody.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 31!))
+        Me.tlpUserBody.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 69!))
+        Me.tlpUserBody.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100!))
+        Me.tlpUsers.Controls.Add(Me.tlpUserBody, 0, 0)
+        Me.tlpUserList = New System.Windows.Forms.TableLayoutPanel()
+        Me.tlpUserList.ColumnCount = 1
+        Me.tlpUserList.RowCount = 3
+        Me.tlpUserList.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpUserList.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100!))
+        Me.tlpUserList.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize))
+        Me.tlpUserList.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize))
+        Me.tlpUserList.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100!))
+        Me.gbUserRecords = New System.Windows.Forms.GroupBox()
+        Me.gbUserRecords.Controls.Add(Me.tlpUserList)
+        Me.gbUserRecords.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.gbUserRecords.Margin = New System.Windows.Forms.Padding(0, 0, 6, 0)
+        Me.gbUserRecords.Name = "gbUserRecords"
+        Me.gbUserRecords.Padding = New System.Windows.Forms.Padding(6)
+        Me.gbUserRecords.TabIndex = 0
+        Me.gbUserRecords.TabStop = False
+        Me.gbUserRecords.Text = "Users"
+        Me.tlpUserBody.Controls.Add(Me.gbUserRecords, 0, 0)
+        Me.tlpUserList.Padding = New System.Windows.Forms.Padding(0)
+        Me.lblUserSearch = New System.Windows.Forms.Label()
+        Me.lblUserSearch.AutoSize = True
+        Me.lblUserSearch.Margin = New System.Windows.Forms.Padding(0, 0, 0, 2)
+        Me.lblUserSearch.Text = "Search"
+        Me.tlpUserList.Controls.Add(Me.lblUserSearch, 0, 0)
+        Me.txtUserSearch = New System.Windows.Forms.TextBox()
+        Me.txtUserSearch.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.txtUserSearch.Margin = New System.Windows.Forms.Padding(0, 0, 0, 6)
+        Me.txtUserSearch.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.tlpUserList.Controls.Add(Me.txtUserSearch, 0, 1)
+        Me.lstUsers = New System.Windows.Forms.ListBox()
+        Me.lstUsers.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lstUsers.Margin = New System.Windows.Forms.Padding(0)
+        Me.lstUsers.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.lstUsers.IntegralHeight = False
+        Me.lstUsers.HorizontalScrollbar = True
+        Me.tlpUserList.Controls.Add(Me.lstUsers, 0, 2)
+        Me.pnlUserEditor = New System.Windows.Forms.Panel()
+        Me.pnlUserEditor.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.pnlUserEditor.AutoScroll = True
+        Me.pnlUserEditor.BackColor = System.Drawing.Color.WhiteSmoke
+        Me.pnlUserEditor.Padding = New System.Windows.Forms.Padding(2)
+        Me.gbUserDetails = New System.Windows.Forms.GroupBox()
+        Me.gbUserDetails.Controls.Add(Me.pnlUserEditor)
+        Me.gbUserDetails.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.gbUserDetails.Margin = New System.Windows.Forms.Padding(0)
+        Me.gbUserDetails.Name = "gbUserDetails"
+        Me.gbUserDetails.Padding = New System.Windows.Forms.Padding(6)
+        Me.gbUserDetails.TabIndex = 1
+        Me.gbUserDetails.TabStop = False
+        Me.gbUserDetails.Text = "User Details"
+        Me.tlpUserBody.Controls.Add(Me.gbUserDetails, 1, 0)
+        Me.tlpUserFields = New System.Windows.Forms.TableLayoutPanel()
+        Me.tlpUserFields.ColumnCount = 2
+        Me.tlpUserFields.RowCount = 5
+        Me.tlpUserFields.Dock = System.Windows.Forms.DockStyle.Top
+        Me.tlpUserFields.AutoSize = True
+        Me.tlpUserFields.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
+        Me.tlpUserFields.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 46!))
+        Me.tlpUserFields.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 54!))
+        Me.tlpUserFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpUserFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpUserFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpUserFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.tlpUserFields.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize, 0!))
+        Me.pnlUserEditor.Controls.Add(Me.tlpUserFields)
+        Me.lblUserLoginName = New System.Windows.Forms.Label()
+        Me.lblUserLoginName.Text = "Windows login *"
+        Me.lblUserLoginName.AutoSize = True
+        Me.lblUserLoginName.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblUserLoginName.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpUserFields.Controls.Add(Me.lblUserLoginName, 0, 0)
+        Me.txtUserLoginName = New System.Windows.Forms.TextBox()
+        Me.txtUserLoginName.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtUserLoginName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtUserLoginName.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtUserLoginName.MaxLength = 100
+        Me.tlpUserFields.Controls.Add(Me.txtUserLoginName, 1, 0)
+        Me.lblUserDisplayName = New System.Windows.Forms.Label()
+        Me.lblUserDisplayName.Text = "Full name *"
+        Me.lblUserDisplayName.AutoSize = True
+        Me.lblUserDisplayName.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblUserDisplayName.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpUserFields.Controls.Add(Me.lblUserDisplayName, 0, 1)
+        Me.txtUserDisplayName = New System.Windows.Forms.TextBox()
+        Me.txtUserDisplayName.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtUserDisplayName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtUserDisplayName.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtUserDisplayName.MaxLength = 150
+        Me.tlpUserFields.Controls.Add(Me.txtUserDisplayName, 1, 1)
+        Me.lblUserEmail = New System.Windows.Forms.Label()
+        Me.lblUserEmail.Text = "Email"
+        Me.lblUserEmail.AutoSize = True
+        Me.lblUserEmail.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblUserEmail.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpUserFields.Controls.Add(Me.lblUserEmail, 0, 2)
+        Me.txtUserEmail = New System.Windows.Forms.TextBox()
+        Me.txtUserEmail.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.txtUserEmail.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtUserEmail.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.txtUserEmail.MaxLength = 254
+        Me.tlpUserFields.Controls.Add(Me.txtUserEmail, 1, 2)
+        Me.lblUserUserRole = New System.Windows.Forms.Label()
+        Me.lblUserUserRole.Text = "Role *"
+        Me.lblUserUserRole.AutoSize = True
+        Me.lblUserUserRole.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblUserUserRole.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpUserFields.Controls.Add(Me.lblUserUserRole, 0, 3)
+        Me.cboUserRole = New System.Windows.Forms.ComboBox()
+        Me.cboUserRole.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.cboUserRole.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.cboUserRole.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
+        Me.cboUserRole.Items.AddRange(New Object() {"User", "Admin"})
+        Me.tlpUserFields.Controls.Add(Me.cboUserRole, 1, 3)
+        Me.lblUserIsActive = New System.Windows.Forms.Label()
+        Me.lblUserIsActive.Text = "Active"
+        Me.lblUserIsActive.AutoSize = True
+        Me.lblUserIsActive.Anchor = System.Windows.Forms.AnchorStyles.Left
+        Me.lblUserIsActive.Margin = New System.Windows.Forms.Padding(2, 2, 6, 2)
+        Me.tlpUserFields.Controls.Add(Me.lblUserIsActive, 0, 4)
+        Me.chkUserIsActive = New System.Windows.Forms.CheckBox()
+        Me.chkUserIsActive.Anchor = System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.chkUserIsActive.Margin = New System.Windows.Forms.Padding(2, 2, 4, 2)
+        Me.chkUserIsActive.AutoSize = True
+        Me.chkUserIsActive.Checked = True
+        Me.tlpUserFields.Controls.Add(Me.chkUserIsActive, 1, 4)
+        Me.lblUserStatus = New System.Windows.Forms.Label()
+        Me.lblUserStatus.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblUserStatus.Text = "Select a record to edit."
+        Me.lblUserStatus.ForeColor = System.Drawing.Color.DimGray
+        Me.lblUserStatus.AutoEllipsis = True
+        Me.lblUserStatus.Margin = New System.Windows.Forms.Padding(0)
+        Me.lblUserStatus.Padding = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.lblUserStatus.BackColor = System.Drawing.SystemColors.Control
+        Me.lblUserStatus.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.tlpUsers.Controls.Add(Me.lblUserStatus, 0, 2)
+        Me.flpUserButtons = New System.Windows.Forms.FlowLayoutPanel()
+        Me.flpUserButtons.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.flpUserButtons.FlowDirection = System.Windows.Forms.FlowDirection.RightToLeft
+        Me.flpUserButtons.WrapContents = False
+        Me.flpUserButtons.Margin = New System.Windows.Forms.Padding(0)
+        Me.tlpUsers.Controls.Add(Me.flpUserButtons, 0, 1)
+        Me.btnUserClose = New System.Windows.Forms.Button()
+        Me.btnUserClose.Text = "Close"
+        Me.btnUserClose.Size = New System.Drawing.Size(96, 32)
+        Me.btnUserClose.Margin = New System.Windows.Forms.Padding(6, 4, 0, 0)
+        Me.btnUserClose.BackColor = System.Drawing.Color.SteelBlue
+        Me.btnUserClose.ForeColor = System.Drawing.Color.White
+        Me.btnUserClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnUserClose.UseVisualStyleBackColor = False
+        Me.flpUserButtons.Controls.Add(Me.btnUserClose)
+        Me.btnUserSave = New System.Windows.Forms.Button()
+        Me.btnUserSave.Text = "Save"
+        Me.btnUserSave.Size = New System.Drawing.Size(96, 32)
+        Me.btnUserSave.Margin = New System.Windows.Forms.Padding(6, 4, 0, 0)
+        Me.btnUserSave.BackColor = System.Drawing.Color.SteelBlue
+        Me.btnUserSave.ForeColor = System.Drawing.Color.White
+        Me.btnUserSave.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnUserSave.UseVisualStyleBackColor = False
+        Me.flpUserButtons.Controls.Add(Me.btnUserSave)
+        Me.btnUserCancel = New System.Windows.Forms.Button()
+        Me.btnUserCancel.Text = "Cancel"
+        Me.btnUserCancel.Size = New System.Drawing.Size(96, 32)
+        Me.btnUserCancel.Margin = New System.Windows.Forms.Padding(6, 4, 0, 0)
+        Me.btnUserCancel.BackColor = System.Drawing.Color.SteelBlue
+        Me.btnUserCancel.ForeColor = System.Drawing.Color.White
+        Me.btnUserCancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnUserCancel.UseVisualStyleBackColor = False
+        Me.flpUserButtons.Controls.Add(Me.btnUserCancel)
+        Me.btnUserNew = New System.Windows.Forms.Button()
+        Me.btnUserNew.Text = "New"
+        Me.btnUserNew.Size = New System.Drawing.Size(96, 32)
+        Me.btnUserNew.Margin = New System.Windows.Forms.Padding(6, 4, 0, 0)
+        Me.btnUserNew.BackColor = System.Drawing.Color.SteelBlue
+        Me.btnUserNew.ForeColor = System.Drawing.Color.White
+        Me.btnUserNew.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnUserNew.UseVisualStyleBackColor = False
+        Me.flpUserButtons.Controls.Add(Me.btnUserNew)
+        Me.btnUserReload = New System.Windows.Forms.Button()
+        Me.btnUserReload.Text = "Reload"
+        Me.btnUserReload.Size = New System.Drawing.Size(96, 32)
+        Me.btnUserReload.Margin = New System.Windows.Forms.Padding(6, 4, 0, 0)
+        Me.btnUserReload.BackColor = System.Drawing.Color.SteelBlue
+        Me.btnUserReload.ForeColor = System.Drawing.Color.White
+        Me.btnUserReload.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnUserReload.UseVisualStyleBackColor = False
+        Me.flpUserButtons.Controls.Add(Me.btnUserReload)
+        Me.tlpMain.Name = "tlpMain"
+        Me.tlpMain.TabIndex = 0
+        Me.lblTitle.Name = "lblTitle"
+        Me.lblTitle.TabIndex = 1
+        Me.tabMaintenance.Name = "tabMaintenance"
+        Me.tabMaintenance.TabIndex = 2
+        Me.tabStrategies.Name = "tabStrategies"
+        Me.tabStrategies.TabIndex = 3
+        Me.tlpStrategies.Name = "tlpStrategies"
+        Me.tlpStrategies.TabIndex = 4
+        Me.tlpStrategyBody.Name = "tlpStrategyBody"
+        Me.tlpStrategyBody.TabIndex = 5
+        Me.tlpStrategyList.Name = "tlpStrategyList"
+        Me.tlpStrategyList.TabIndex = 6
+        Me.lblStrategySearch.Name = "lblStrategySearch"
+        Me.lblStrategySearch.TabIndex = 7
+        Me.txtStrategySearch.Name = "txtStrategySearch"
+        Me.txtStrategySearch.TabIndex = 8
+        Me.lstStrategies.Name = "lstStrategies"
+        Me.lstStrategies.TabIndex = 9
+        Me.pnlStrategyEditor.Name = "pnlStrategyEditor"
+        Me.pnlStrategyEditor.TabIndex = 10
+        Me.tlpStrategyFields.Name = "tlpStrategyFields"
+        Me.tlpStrategyFields.TabIndex = 11
+        Me.lblStrategyInstitution.Name = "lblStrategyInstitution"
+        Me.lblStrategyInstitution.TabIndex = 12
+        Me.txtStrategyInstitution.Name = "txtStrategyInstitution"
+        Me.txtStrategyInstitution.TabIndex = 13
+        Me.lblStrategyStrategyName.Name = "lblStrategyStrategyName"
+        Me.lblStrategyStrategyName.TabIndex = 14
+        Me.txtStrategyName.Name = "txtStrategyName"
+        Me.txtStrategyName.TabIndex = 15
+        Me.lblStrategyAccountCount.Name = "lblStrategyAccountCount"
+        Me.lblStrategyAccountCount.TabIndex = 16
+        Me.txtStrategyAccountCount.Name = "txtStrategyAccountCount"
+        Me.txtStrategyAccountCount.TabIndex = 17
+        Me.lblStrategyPricingSchedule.Name = "lblStrategyPricingSchedule"
+        Me.lblStrategyPricingSchedule.TabIndex = 18
+        Me.txtStrategyPricingSchedule.Name = "txtStrategyPricingSchedule"
+        Me.txtStrategyPricingSchedule.TabIndex = 19
+        Me.lblStrategyCardholderAgreement.Name = "lblStrategyCardholderAgreement"
+        Me.lblStrategyCardholderAgreement.TabIndex = 20
+        Me.txtStrategyCardholderAgreement.Name = "txtStrategyCardholderAgreement"
+        Me.txtStrategyCardholderAgreement.TabIndex = 21
+        Me.lblStrategyStrategyDescription.Name = "lblStrategyStrategyDescription"
+        Me.lblStrategyStrategyDescription.TabIndex = 22
+        Me.txtStrategyDescription.Name = "txtStrategyDescription"
+        Me.txtStrategyDescription.TabIndex = 23
+        Me.lblStrategyActualCashRate.Name = "lblStrategyActualCashRate"
+        Me.lblStrategyActualCashRate.TabIndex = 24
+        Me.txtStrategyActualCashRate.Name = "txtStrategyActualCashRate"
+        Me.txtStrategyActualCashRate.TabIndex = 25
+        Me.lblStrategyActualPurchaseAPR.Name = "lblStrategyActualPurchaseAPR"
+        Me.lblStrategyActualPurchaseAPR.TabIndex = 26
+        Me.txtStrategyActualPurchaseAPR.Name = "txtStrategyActualPurchaseAPR"
+        Me.txtStrategyActualPurchaseAPR.TabIndex = 27
+        Me.lblStrategyMonthlyPeriodicRate.Name = "lblStrategyMonthlyPeriodicRate"
+        Me.lblStrategyMonthlyPeriodicRate.TabIndex = 28
+        Me.txtStrategyMonthlyPeriodicRate.Name = "txtStrategyMonthlyPeriodicRate"
+        Me.txtStrategyMonthlyPeriodicRate.TabIndex = 29
+        Me.lblStrategyCashBaseRate.Name = "lblStrategyCashBaseRate"
+        Me.lblStrategyCashBaseRate.TabIndex = 30
+        Me.txtStrategyCashBaseRate.Name = "txtStrategyCashBaseRate"
+        Me.txtStrategyCashBaseRate.TabIndex = 31
+        Me.lblStrategyMerchandiseBaseRate.Name = "lblStrategyMerchandiseBaseRate"
+        Me.lblStrategyMerchandiseBaseRate.TabIndex = 32
+        Me.txtStrategyMerchandiseBaseRate.Name = "txtStrategyMerchandiseBaseRate"
+        Me.txtStrategyMerchandiseBaseRate.TabIndex = 33
+        Me.lblStrategyLateChargeMaximum.Name = "lblStrategyLateChargeMaximum"
+        Me.lblStrategyLateChargeMaximum.TabIndex = 34
+        Me.txtStrategyLateChargeMaximum.Name = "txtStrategyLateChargeMaximum"
+        Me.txtStrategyLateChargeMaximum.TabIndex = 35
+        Me.lblStrategyCheckChargeMinimumOrFixed.Name = "lblStrategyCheckChargeMinimumOrFixed"
+        Me.lblStrategyCheckChargeMinimumOrFixed.TabIndex = 36
+        Me.txtStrategyCheckChargeMinimumOrFixed.Name = "txtStrategyCheckChargeMinimumOrFixed"
+        Me.txtStrategyCheckChargeMinimumOrFixed.TabIndex = 37
+        Me.lblStrategyItemChargeAmount.Name = "lblStrategyItemChargeAmount"
+        Me.lblStrategyItemChargeAmount.TabIndex = 38
+        Me.txtStrategyItemChargeAmount.Name = "txtStrategyItemChargeAmount"
+        Me.txtStrategyItemChargeAmount.TabIndex = 39
+        Me.lblStrategyBalanceTransferFee.Name = "lblStrategyBalanceTransferFee"
+        Me.lblStrategyBalanceTransferFee.TabIndex = 40
+        Me.txtStrategyBalanceTransferFee.Name = "txtStrategyBalanceTransferFee"
+        Me.txtStrategyBalanceTransferFee.TabIndex = 41
+        Me.lblStrategyMinimumPaymentAmount.Name = "lblStrategyMinimumPaymentAmount"
+        Me.lblStrategyMinimumPaymentAmount.TabIndex = 42
+        Me.txtStrategyMinimumPaymentAmount.Name = "txtStrategyMinimumPaymentAmount"
+        Me.txtStrategyMinimumPaymentAmount.TabIndex = 43
+        Me.lblStrategyMinimumPaymentPercent.Name = "lblStrategyMinimumPaymentPercent"
+        Me.lblStrategyMinimumPaymentPercent.TabIndex = 44
+        Me.txtStrategyMinimumPaymentPercent.Name = "txtStrategyMinimumPaymentPercent"
+        Me.txtStrategyMinimumPaymentPercent.TabIndex = 45
+        Me.lblStrategyAsOfDate.Name = "lblStrategyAsOfDate"
+        Me.lblStrategyAsOfDate.TabIndex = 46
+        Me.dtpStrategyAsOfDate.Name = "dtpStrategyAsOfDate"
+        Me.dtpStrategyAsOfDate.TabIndex = 47
+        Me.lblStrategyIsActive.Name = "lblStrategyIsActive"
+        Me.lblStrategyIsActive.TabIndex = 48
+        Me.chkStrategyIsActive.Name = "chkStrategyIsActive"
+        Me.chkStrategyIsActive.TabIndex = 49
+        Me.lblStrategyStatus.Name = "lblStrategyStatus"
+        Me.lblStrategyStatus.TabIndex = 50
+        Me.flpStrategyButtons.Name = "flpStrategyButtons"
+        Me.flpStrategyButtons.TabIndex = 51
+        Me.btnStrategyClose.Name = "btnStrategyClose"
+        Me.btnStrategyClose.TabIndex = 52
+        Me.btnStrategySave.Name = "btnStrategySave"
+        Me.btnStrategySave.TabIndex = 53
+        Me.btnStrategyCancel.Name = "btnStrategyCancel"
+        Me.btnStrategyCancel.TabIndex = 54
+        Me.btnStrategyNew.Name = "btnStrategyNew"
+        Me.btnStrategyNew.TabIndex = 55
+        Me.btnStrategyReload.Name = "btnStrategyReload"
+        Me.btnStrategyReload.TabIndex = 56
+        Me.tabUsers.Name = "tabUsers"
+        Me.tabUsers.TabIndex = 57
+        Me.tlpUsers.Name = "tlpUsers"
+        Me.tlpUsers.TabIndex = 58
+        Me.tlpUserBody.Name = "tlpUserBody"
+        Me.tlpUserBody.TabIndex = 59
+        Me.tlpUserList.Name = "tlpUserList"
+        Me.tlpUserList.TabIndex = 60
+        Me.lblUserSearch.Name = "lblUserSearch"
+        Me.lblUserSearch.TabIndex = 61
+        Me.txtUserSearch.Name = "txtUserSearch"
+        Me.txtUserSearch.TabIndex = 62
+        Me.lstUsers.Name = "lstUsers"
+        Me.lstUsers.TabIndex = 63
+        Me.pnlUserEditor.Name = "pnlUserEditor"
+        Me.pnlUserEditor.TabIndex = 64
+        Me.tlpUserFields.Name = "tlpUserFields"
+        Me.tlpUserFields.TabIndex = 65
+        Me.lblUserLoginName.Name = "lblUserLoginName"
+        Me.lblUserLoginName.TabIndex = 66
+        Me.txtUserLoginName.Name = "txtUserLoginName"
+        Me.txtUserLoginName.TabIndex = 67
+        Me.lblUserDisplayName.Name = "lblUserDisplayName"
+        Me.lblUserDisplayName.TabIndex = 68
+        Me.txtUserDisplayName.Name = "txtUserDisplayName"
+        Me.txtUserDisplayName.TabIndex = 69
+        Me.lblUserEmail.Name = "lblUserEmail"
+        Me.lblUserEmail.TabIndex = 70
+        Me.txtUserEmail.Name = "txtUserEmail"
+        Me.txtUserEmail.TabIndex = 71
+        Me.lblUserUserRole.Name = "lblUserUserRole"
+        Me.lblUserUserRole.TabIndex = 72
+        Me.cboUserRole.Name = "cboUserRole"
+        Me.cboUserRole.TabIndex = 73
+        Me.lblUserIsActive.Name = "lblUserIsActive"
+        Me.lblUserIsActive.TabIndex = 74
+        Me.chkUserIsActive.Name = "chkUserIsActive"
+        Me.chkUserIsActive.TabIndex = 75
+        Me.lblUserStatus.Name = "lblUserStatus"
+        Me.lblUserStatus.TabIndex = 76
+        Me.flpUserButtons.Name = "flpUserButtons"
+        Me.flpUserButtons.TabIndex = 77
+        Me.btnUserClose.Name = "btnUserClose"
+        Me.btnUserClose.TabIndex = 78
+        Me.btnUserSave.Name = "btnUserSave"
+        Me.btnUserSave.TabIndex = 79
+        Me.btnUserCancel.Name = "btnUserCancel"
+        Me.btnUserCancel.TabIndex = 80
+        Me.btnUserNew.Name = "btnUserNew"
+        Me.btnUserNew.TabIndex = 81
+        Me.btnUserReload.Name = "btnUserReload"
+        Me.btnUserReload.TabIndex = 82
+        Me.SuspendLayout()
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 20.0!)
+        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+        Me.ClientSize = New System.Drawing.Size(850, 550)
+        Me.MinimumSize = New System.Drawing.Size(760, 465)
+        Me.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.BackColor = System.Drawing.Color.WhiteSmoke
+        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent
+        Me.Text = "Pricing Strategy Tool | Maintenance"
+        Me.Name = "frmMaintenance"
+        Me.Controls.Add(Me.tlpMain)
+        Me.ResumeLayout(False)
+    End Sub
+
+    Friend WithEvents gbStrategyRecords As System.Windows.Forms.GroupBox
+    Friend WithEvents gbStrategyDetails As System.Windows.Forms.GroupBox
+    Friend WithEvents gbUserRecords As System.Windows.Forms.GroupBox
+    Friend WithEvents gbUserDetails As System.Windows.Forms.GroupBox
+    Friend WithEvents tlpMain As System.Windows.Forms.TableLayoutPanel
+    Friend WithEvents lblTitle As System.Windows.Forms.Label
+    Friend WithEvents tabMaintenance As System.Windows.Forms.TabControl
+    Friend WithEvents tabStrategies As System.Windows.Forms.TabPage
+    Friend WithEvents tlpStrategies As System.Windows.Forms.TableLayoutPanel
+    Friend WithEvents tlpStrategyBody As System.Windows.Forms.TableLayoutPanel
+    Friend WithEvents tlpStrategyList As System.Windows.Forms.TableLayoutPanel
+    Friend WithEvents lblStrategySearch As System.Windows.Forms.Label
+    Friend WithEvents txtStrategySearch As System.Windows.Forms.TextBox
+    Friend WithEvents lstStrategies As System.Windows.Forms.ListBox
+    Friend WithEvents pnlStrategyEditor As System.Windows.Forms.Panel
+    Friend WithEvents tlpStrategyFields As System.Windows.Forms.TableLayoutPanel
+    Friend WithEvents lblStrategyInstitution As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyInstitution As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyStrategyName As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyName As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyAccountCount As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyAccountCount As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyPricingSchedule As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyPricingSchedule As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyCardholderAgreement As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyCardholderAgreement As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyStrategyDescription As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyDescription As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyActualCashRate As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyActualCashRate As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyActualPurchaseAPR As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyActualPurchaseAPR As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyMonthlyPeriodicRate As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyMonthlyPeriodicRate As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyCashBaseRate As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyCashBaseRate As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyMerchandiseBaseRate As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyMerchandiseBaseRate As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyLateChargeMaximum As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyLateChargeMaximum As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyCheckChargeMinimumOrFixed As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyCheckChargeMinimumOrFixed As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyItemChargeAmount As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyItemChargeAmount As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyBalanceTransferFee As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyBalanceTransferFee As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyMinimumPaymentAmount As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyMinimumPaymentAmount As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyMinimumPaymentPercent As System.Windows.Forms.Label
+    Friend WithEvents txtStrategyMinimumPaymentPercent As System.Windows.Forms.TextBox
+    Friend WithEvents lblStrategyAsOfDate As System.Windows.Forms.Label
+    Friend WithEvents dtpStrategyAsOfDate As System.Windows.Forms.DateTimePicker
+    Friend WithEvents lblStrategyIsActive As System.Windows.Forms.Label
+    Friend WithEvents chkStrategyIsActive As System.Windows.Forms.CheckBox
+    Friend WithEvents lblStrategyStatus As System.Windows.Forms.Label
+    Friend WithEvents flpStrategyButtons As System.Windows.Forms.FlowLayoutPanel
+    Friend WithEvents btnStrategyClose As System.Windows.Forms.Button
+    Friend WithEvents btnStrategySave As System.Windows.Forms.Button
+    Friend WithEvents btnStrategyCancel As System.Windows.Forms.Button
+    Friend WithEvents btnStrategyNew As System.Windows.Forms.Button
+    Friend WithEvents btnStrategyReload As System.Windows.Forms.Button
+    Friend WithEvents tabUsers As System.Windows.Forms.TabPage
+    Friend WithEvents tlpUsers As System.Windows.Forms.TableLayoutPanel
+    Friend WithEvents tlpUserBody As System.Windows.Forms.TableLayoutPanel
+    Friend WithEvents tlpUserList As System.Windows.Forms.TableLayoutPanel
+    Friend WithEvents lblUserSearch As System.Windows.Forms.Label
+    Friend WithEvents txtUserSearch As System.Windows.Forms.TextBox
+    Friend WithEvents lstUsers As System.Windows.Forms.ListBox
+    Friend WithEvents pnlUserEditor As System.Windows.Forms.Panel
+    Friend WithEvents tlpUserFields As System.Windows.Forms.TableLayoutPanel
+    Friend WithEvents lblUserLoginName As System.Windows.Forms.Label
+    Friend WithEvents txtUserLoginName As System.Windows.Forms.TextBox
+    Friend WithEvents lblUserDisplayName As System.Windows.Forms.Label
+    Friend WithEvents txtUserDisplayName As System.Windows.Forms.TextBox
+    Friend WithEvents lblUserEmail As System.Windows.Forms.Label
+    Friend WithEvents txtUserEmail As System.Windows.Forms.TextBox
+    Friend WithEvents lblUserUserRole As System.Windows.Forms.Label
+    Friend WithEvents cboUserRole As System.Windows.Forms.ComboBox
+    Friend WithEvents lblUserIsActive As System.Windows.Forms.Label
+    Friend WithEvents chkUserIsActive As System.Windows.Forms.CheckBox
+    Friend WithEvents lblUserStatus As System.Windows.Forms.Label
+    Friend WithEvents flpUserButtons As System.Windows.Forms.FlowLayoutPanel
+    Friend WithEvents btnUserClose As System.Windows.Forms.Button
+    Friend WithEvents btnUserSave As System.Windows.Forms.Button
+    Friend WithEvents btnUserCancel As System.Windows.Forms.Button
+    Friend WithEvents btnUserNew As System.Windows.Forms.Button
+    Friend WithEvents btnUserReload As System.Windows.Forms.Button
+End Class
